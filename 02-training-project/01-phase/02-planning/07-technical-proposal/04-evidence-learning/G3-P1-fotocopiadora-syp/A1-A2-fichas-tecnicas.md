@@ -1,6 +1,6 @@
 # A1 · Formato de ficha técnica y A2 · Fichas diligenciadas
 
-**Variante del escenario:** A (60 usuarios, 15 concurrentes, 1 sede, disponibilidad 99,0 %, tope $45.000.000). *Asumida mientras el instructor confirma la variante; si es otra, se cambian los parámetros de [A5](A5-condiciones-tecnicas.md) y de la hoja [A6](A6-estimacion-economica.xlsx).*
+**Variante del escenario:** A (60 usuarios, 15 concurrentes, 1 sede, disponibilidad 99,0 %, tope $45.000.000). *Elegida según la necesidad del proyecto (1 sede, empresa regional pequeña); la justificación está en el [README](README.md).*
 
 ## A1 · Formato propio (14 campos)
 

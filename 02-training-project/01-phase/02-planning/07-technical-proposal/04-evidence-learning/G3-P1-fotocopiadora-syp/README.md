@@ -9,7 +9,7 @@
 | Producto | P1 Especificaciones técnicas |
 | Usuario de GitHub del autor | `Kevin81A` |
 | Ficha | 3413974 |
-| Variante del escenario asignada (A, B, C o D) | **A (asumida; pendiente de confirmar con el instructor)** |
+| Variante del escenario asignada (A, B, C o D) | **A**, elegida según la necesidad del proyecto (indicación del instructor, 2026-12-01): Fotocopiadoras SyP tiene **1 sede** (Neiva); los usuarios con cuenta son el personal (administración, ventas y técnico) y los clientes frecuentes, oficinas y colegios del Huila, unos 60, con 15 a la vez en hora pico; una caída corta no detiene el negocio porque también vende por WhatsApp y en el local (99,0 % basta); y $45 M es un tope realista para una pyme. B, C y D piden 2 a 4 sedes y más usuarios de los que tiene la empresa. |
 | Caso de estudio (nombre del proyecto de mi fork) | SyP Web · Fotocopiadoras SyP (Neiva) |
 | Fecha de la última actualización | 2026-11-26 |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
@@ -59,7 +59,7 @@ Resultado de la hoja A6 (variante A): talento humano 405,9 h ≈ $14,2 M; total 
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | 2026-11-26 | Fichas, referentes, licencias, condiciones técnicas y hoja de costos | (ver historial de la carpeta) |
-| (pendiente) | Segundo día de trabajo: ajustes tras confirmar la variante | |
+| 2026-12-01 | Variante A justificada según la necesidad del proyecto; correo transaccional cambiado a Brevo gratuito tras verificar su precio (A4 y A6); referente de la Ley 1480 ajustado a la venta sin precios por WhatsApp | (ver historial de la carpeta) |
 
 Regla: commits en al menos 2 días distintos y mínimo 3 commits por producto.
 
@@ -73,7 +73,8 @@ Regla: commits en al menos 2 días distintos y mínimo 3 commits por producto.
 | [Decisión 351 de 1993 · WIPO Lex](https://www.wipo.int/wipolex/es/legislation/details/9445) | 2026-11-26 | Referente 3 |
 | [WCAG 2.2 · W3C](https://www.w3.org/TR/WCAG22/) | 2026-11-26 | Referente 4 |
 | [Ley 1480 de 2011 · Secretaría del Senado](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html) | 2026-11-26 | Referente 5 |
-| [Render pricing](https://render.com/pricing) · [Amazon SES pricing](https://aws.amazon.com/ses/pricing/) | 2026-11-26 | Costos de hosting y correo |
+| [Render pricing](https://render.com/pricing) · [Amazon SES pricing](https://aws.amazon.com/ses/pricing/) | 2026-11-26 | Costos de hosting y correo (v1) |
+| [Brevo pricing](https://www.brevo.com/pricing/) | 2026-12-01 | Correo transaccional (plan gratuito, 300 correos/día) |
 
 ## 8. Uso de herramientas de IA (declaración)
 
