@@ -11,5 +11,6 @@
 
 | # | Sección de la propuesta | Cambio | Origen (sugerencia del acta) | ¿Actualizado en B2? | ¿Actualizado en B6 (ANS)? |
 |---|---|---|---|---|---|
+| C0 | 6 (arquitectura y despliegue) y 9 (costos) | Correo transaccional: Amazon SES → **Brevo plan gratuito** | No viene del acta: verificación de precios del 2026-12-01 (ver [B1](B1-comparativo-proveedores.md)) | Sí (fila 8, $0) | No aplica (el ANS no depende del proveedor de correo) |
 | C1 | | | S? | | |
 | C2 | | | S? | | |

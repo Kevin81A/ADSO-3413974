@@ -9,7 +9,7 @@
 | Producto | P2 Propuesta técnica y validación |
 | Usuario de GitHub del autor | `Kevin81A` |
 | Ficha | 3413974 |
-| Variante del escenario asignada (A, B, C o D) | **A (asumida; pendiente de confirmar con el instructor)** |
+| Variante del escenario asignada (A, B, C o D) | **A**, elegida según la necesidad del proyecto (1 sede en Neiva, unos 60 usuarios con cuenta, 99,0 % suficiente, tope $45 M realista para una pyme); justificación completa en el README de [G3-P1](../G3-P1-fotocopiadora-syp/README.md) |
 | Caso de estudio (nombre del proyecto de mi fork) | SyP Web · Fotocopiadoras SyP (Neiva) |
 | Fecha de la última actualización | 2026-11-26 |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
@@ -58,7 +58,8 @@
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | 2026-11-26 | Comparativo, presupuesto, propuesta v1.0, presentación, contrato, términos de referencia y ANS | (ver historial de la carpeta) |
-| (pendiente) | Reunión de validación, acta, v1.1 y verificación de Brevo | |
+| 2026-12-01 | Variante A justificada; precio de Brevo verificado en el navegador: el comparativo de correo recomienda ahora Brevo gratuito y el presupuesto se ajustó | (ver historial de la carpeta) |
+| (pendiente) | Reunión de validación, acta y v1.1 | |
 
 ## 7. Fuentes consultadas
 
@@ -69,7 +70,7 @@
 | [DigitalOcean Droplets pricing](https://www.digitalocean.com/pricing/droplets) | 2026-11-26 | Comparativo |
 | [Amazon SES pricing](https://aws.amazon.com/ses/pricing/) | 2026-11-26 | Comparativo y presupuesto |
 | [Twilio SendGrid pricing](https://www.twilio.com/en-us/products/email-api/pricing) | 2026-11-26 | Comparativo |
-| [Brevo pricing](https://www.brevo.com/pricing/) | pendiente | Comparativo (no se pudo leer automáticamente) |
+| [Brevo pricing](https://www.brevo.com/pricing/) | 2026-12-01 | Comparativo y presupuesto (plan gratuito: 300 correos/día) |
 
 ## 8. Uso de herramientas de IA (declaración)
 

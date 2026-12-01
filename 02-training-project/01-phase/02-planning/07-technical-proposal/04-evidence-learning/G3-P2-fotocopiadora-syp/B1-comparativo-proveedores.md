@@ -33,16 +33,16 @@ DigitalOcean: TCO $6.068.000 (infraestructura $1.728.000 + configuración de 16 
 
 | Criterio | Peso | Amazon SES | Twilio SendGrid Essentials | Brevo (gratuito) |
 |---|---|---|---|---|
-| Costo total a 36 meses (TCO) | 30 % | 5 | 2 | 4 |
+| Costo total a 36 meses (TCO) | 30 % | 5 | 2 | 5 |
 | Facilidad de integración con la API | 20 % | 3 | 5 | 4 |
 | Entregabilidad y reputación | 20 % | 5 | 5 | 4 |
 | Soporte en español / documentación | 15 % | 3 | 4 | 4 |
-| Límite de envíos frente a la demanda (≈ 600/mes) | 15 % | 4 | 5 | 3 |
-| **Puntaje ponderado (1 a 5)** | **100 %** | **4,15** | **3,95** | **3,85** |
+| Límite de envíos frente a la demanda (≈ 600/mes) | 15 % | 4 | 5 | 5 |
+| **Puntaje ponderado (1 a 5)** | **100 %** | **4,15** | **3,95** | **4,45** |
 
-**TCO a 36 meses:** Amazon SES (recomendado) = USD 0,06/mes × 36 × 4.000 + 6 h de configuración = **$218.640** · SendGrid (mejor descartado) = USD 19,95/mes × 36 × 4.000 + 3 h = **$2.977.800**.
+**TCO a 36 meses:** Brevo plan gratuito (recomendado) = USD 0/mes + 4 h de configuración (dominio, SPF, DKIM y DMARC) × $35.000 = **$140.000** · Amazon SES (mejor descartado) = USD 0,06/mes × 36 × 4.000 + 6 h de configuración (incluye pedir la salida del *sandbox*) = **$218.640** · SendGrid = USD 19,95/mes × 36 × 4.000 + 3 h = **$2.977.800**.
 
-**Recomendación:** **Amazon SES**. Por el volumen de SyP Web (≈ 600 correos/mes) el pago por uso cuesta centavos. SendGrid integra más fácil, pero cobra una tarifa fija 13 veces mayor en 36 meses. Brevo **queda pendiente de verificación**: su página de precios no se pudo leer automáticamente el 2026-11-26. Antes de la entrega hay que abrirla en el navegador y anotar el límite diario del plan gratuito y la fecha (pestaña «Evidencia» de la hoja).
+**Recomendación (ajustada el 2026-12-01):** **Brevo, plan gratuito**. El 2026-11-26 su precio quedó pendiente porque la página no se pudo leer; el 2026-12-01 se verificó en el navegador: el plan gratuito envía **hasta 300 correos al día** (≈ 9.000 al mes), incluye correo transaccional por API y SMTP, y no cobra. Eso cubre de sobra los ≈ 600 correos/mes de SyP Web (≈ 20 al día) y la ficha FT-SW-02 (≥ 1.000/mes). Con el dato verificado, el TCO de Brevo pasa a 5 y su límite de envíos a 5, y su puntaje (4,45) supera al de Amazon SES (4,15); en TCO los dos sacan 5 porque la diferencia a 36 meses es de unos $79.000. Se descarta SES porque, aunque cuesta centavos, exige más configuración (salida del *sandbox* de AWS) y soporte solo en inglés. Se descarta SendGrid por su tarifa fija. **Condición a vigilar:** si algún día se superan 300 correos en un día, se pasa al plan Starter (USD 9/mes, desde 5.000 correos/mes, sin el logo de Brevo); ese costo queda como riesgo y no como gasto fijo. El cambio de proveedor se registra en el [control de cambios](B7-control-cambios.md).
 
 ## Evidencia
 
@@ -53,4 +53,4 @@ DigitalOcean: TCO $6.068.000 (infraestructura $1.728.000 + configuración de 16 
 | DigitalOcean | https://www.digitalocean.com/pricing/droplets | 2026-11-26 |
 | Amazon SES | https://aws.amazon.com/ses/pricing/ | 2026-11-26 |
 | Twilio SendGrid | https://www.twilio.com/en-us/products/email-api/pricing | 2026-11-26 |
-| Brevo | https://www.brevo.com/pricing/ | **Pendiente** |
+| Brevo | https://www.brevo.com/pricing/ | 2026-12-01 |
