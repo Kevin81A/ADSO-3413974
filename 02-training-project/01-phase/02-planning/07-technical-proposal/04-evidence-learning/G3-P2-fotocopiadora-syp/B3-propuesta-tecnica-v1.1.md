@@ -6,7 +6,7 @@
 
 ## 1. Resumen ejecutivo
 
-Fotocopiadoras SyP vende equipos, insumos y servicio técnico, y hoy atiende casi todo por WhatsApp y en el local. Proponemos **SyP Web**: una tienda en línea con catálogo, carrito y pedidos, un módulo de solicitudes de servicio técnico, cotizaciones con IVA y un panel para que el personal maneje productos, precios y pedidos sin depender de un programador.
+Fotocopiadoras SyP vende equipos, insumos y servicio técnico, y hoy atiende casi todo por WhatsApp y en el local. Proponemos **SyP Web**: una tienda en línea con catálogo (sin precios públicos), carrito y pedido por WhatsApp, un módulo de solicitudes de servicio técnico, cotizaciones con IVA y un panel para que el personal maneje productos, precios internos y pedidos sin depender de un programador.
 
 - **Plazo:** 40 días hábiles (unas 8 semanas) desde la firma.
 - **Costo del primer año:** $26.595.687 con contingencia y sin margen. **Precio de venta:** $33.244.609 antes de IVA y **$39.561.085 con IVA**, dentro del tope de la variante ($45.000.000).
@@ -15,17 +15,18 @@ Fotocopiadoras SyP vende equipos, insumos y servicio técnico, y hoy atiende cas
 
 ## 2. Entendimiento de la necesidad
 
-- La información de productos y precios está dispersa: el cliente pregunta por WhatsApp y espera respuesta.
+- La información de productos está dispersa: el cliente pregunta por WhatsApp y espera respuesta.
+- Los precios cambian según el cliente y el contrato, así que **no se publican**: ventas cotiza cada pedido por WhatsApp (pedido de la empresa del 2026-11-28, registrado en el referente de la Ley 1480 de [A3](../G3-P1-fotocopiadora-syp/A3-referentes-tecnicos.md)).
 - Las solicitudes de servicio técnico no quedan registradas ni tienen seguimiento de estado.
 - Las cotizaciones para empresas se arman a mano.
-- La propietaria necesita actualizar catálogo y precios sin un programador (RNF-07).
+- La propietaria necesita actualizar el catálogo y los precios internos sin un programador (RNF-07).
 - Hay que proteger los datos personales de los clientes (Ley 1581 de 2012).
 
 El detalle está en el informe de análisis de la G1 y en el SRS v2.1 (42 requisitos funcionales y 11 no funcionales).
 
 ## 3. Alcance
 
-**Incluye:** catálogo con filtros y búsqueda; ficha de producto con variantes y ficha técnica; carrito; checkout con pago por transferencia o contraentrega; cuentas de cliente e historial; solicitudes de servicio técnico con estados; cotizaciones con IVA; reporte de contadores de renting; páginas institucionales y de contacto; panel administrativo; respaldo diario; capacitación de 6 h; despliegue en la nube y dominio.
+**Incluye:** catálogo con filtros y búsqueda, sin precios públicos; ficha de producto con variantes y ficha técnica; carrito; checkout de pedido sin cobro en línea: el pedido se envía por WhatsApp a ventas, que responde con la cotización (precio total con IVA y condiciones) y acuerda el pago por transferencia o contraentrega; cuentas de cliente e historial; solicitudes de servicio técnico con estados; cotizaciones con IVA; reporte de contadores de renting; páginas institucionales y de contacto; panel administrativo; respaldo diario; capacitación de 6 h; despliegue en la nube y dominio.
 
 **Excluye:** pasarela de pago en línea (fase 2; la arquitectura ya la soporta con la estrategia `PagoEnLinea`); comisiones de la pasarela; facturación electrónica DIAN; app móvil nativa; contenido (fotos y textos) más allá de la carga inicial de hasta 200 productos.
 
@@ -66,7 +67,7 @@ Scrum con sprints de 1 semana y revisión con la propietaria cada viernes (30 mi
 | T3 | Prototipo de interfaz | 4 | T1 | 5 | 9 | 9 | 13 | 4 | No |
 | T4 | Módulo catálogo y fichas | 8 | T2, T3 | 11 | 19 | 13 | 21 | 2 | No |
 | T5 | Cuentas y autenticación | 5 | T2 | 11 | 16 | 11 | 16 | 0 | **Sí** |
-| T6 | Carrito, checkout y pagos | 10 | T4, T5 | 19 | 29 | 21 | 31 | 2 | No |
+| T6 | Carrito, checkout de pedido y envío por WhatsApp | 10 | T4, T5 | 19 | 29 | 21 | 31 | 2 | No |
 | T7 | Servicio técnico, cotizaciones y contadores | 7 | T5 | 16 | 23 | 16 | 23 | 0 | **Sí** |
 | T8 | Panel administrativo | 8 | T4, T7 | 23 | 31 | 23 | 31 | 0 | **Sí** |
 | T9 | Pruebas integrales y de seguridad | 5 | T6, T8 | 31 | 36 | 31 | 36 | 0 | **Sí** |

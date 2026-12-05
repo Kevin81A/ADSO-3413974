@@ -41,7 +41,7 @@
 - [x] B4. Presentación a la contraparte: [B4-presentacion.md](B4-presentacion.md)
 - [ ] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — **pendiente de la reunión real con la contraparte**
 - [x] B6. Lista para contrato, términos de referencia y ANS: [B6-contrato-tdr-ans.md](B6-contrato-tdr-ans.md)
-- [ ] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — v1.1 publicada con el cambio C0; **faltan los ajustes del acta B5**
+- [ ] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — v1.1 publicada con los cambios C0 (Brevo) y C1 (catálogo sin precios y pedido por WhatsApp); **faltan los ajustes del acta B5**
 
 ## 5. Autoevaluación de mínimos
 
@@ -59,7 +59,7 @@
 |---|---|---|
 | 2026-11-26 | Comparativo, presupuesto, propuesta v1.0, presentación, contrato, términos de referencia y ANS | (ver historial de la carpeta) |
 | 2026-12-01 | Variante A justificada; precio de Brevo verificado en el navegador: el comparativo de correo recomienda ahora Brevo gratuito y el presupuesto se ajustó | (ver historial de la carpeta) |
-| 2026-12-04 | Propuesta v1.1 con el cambio C0 (Brevo) en el texto, las cifras y un diagrama de despliegue v1.1; control de cambios con el efecto en cifras y las secciones correctas | (ver historial de la carpeta) |
+| 2026-12-04 | Propuesta v1.1 con el cambio C0 (Brevo) en el texto, las cifras y un diagrama de despliegue v1.1; cambio C1: la v1.1 ya no promete precios públicos ni cobro en línea, igual que A3 y la web; TR-5 de B6 con la cifra de la v1.1; control de cambios con el efecto en costo, plazo y riesgo | (ver historial de la carpeta) |
 | (pendiente) | Reunión de validación, acta B5 y ajustes de parámetros en la v1.1, B2 y B6 | |
 
 ## 7. Fuentes consultadas

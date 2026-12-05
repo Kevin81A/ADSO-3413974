@@ -29,7 +29,7 @@ Términos de referencia **simulados** a partir de lo que pidió la propietaria e
 | TR-2 | El personal debe cambiar precios y productos sin programador | Cumple | CU-18 y panel administrativo; §3 |
 | TR-3 | Debe aceptar pago en línea con tarjeta | **Parcial** | Transferencia y contraentrega en la fase 1; pago en línea en la fase 2 (§3, excluido) |
 | TR-4 | Los datos de los clientes deben estar protegidos por ley | Cumple | Referente Ley 1581 (A3) y políticas de seguridad de la G2 |
-| TR-5 | El costo del primer año no debe superar $45.000.000 | Cumple | §8: $39.565.711 con IVA |
+| TR-5 | El costo del primer año no debe superar $45.000.000 | Cumple | §8: $39.561.085 con IVA en la v1.1 ($39.565.711 en la v1.0) |
 | TR-6 | Debe entregarse en menos de 3 meses | Cumple | §6: 40 días hábiles |
 | TR-7 | Debe incluir facturación electrónica DIAN | No cumple | Excluida del alcance (§3); se propone como mejora futura |
 | TR-8 | Debe haber copia de seguridad diaria | Cumple | ANS-4 (RPO 24 h); despliegue de §4 |
