@@ -52,7 +52,7 @@
 | Componentes de licencias / dependencias inventariadas | 8 / 8 |
 | Mis hojas de cálculo usan fórmulas | sí |
 
-Resultado de la hoja A6 (variante A): talento humano 405,9 h ≈ $14,2 M; total estimado a 12 meses ≈ $20,7 M y a 36 meses ≈ $30,9 M sin IVA; el límite superior (+25 %) ≈ $25,9 M cabe en el tope de $45 M.
+Resultado de la hoja A6 (variante A): talento humano 405,9 h ≈ $14,2 M; total estimado a 12 meses ≈ $20,7 M y a 36 meses ≈ $30,9 M sin IVA; el límite superior (+25 %) ≈ $25,9 M cabe en el tope de $45 M. A6 es la estimación preliminar, anterior a la validación: el presupuesto ajustado con el acta (14 h de soporte al mes y RPO 1 h) está en B2 del Producto 2.
 
 ## 6. Historial de trabajo
 
@@ -60,7 +60,7 @@ Resultado de la hoja A6 (variante A): talento humano 405,9 h ≈ $14,2 M; total 
 |---|---|---|
 | 2026-11-26 | Fichas, referentes, licencias, condiciones técnicas y hoja de costos | (ver historial de la carpeta) |
 | 2026-12-01 | Variante A justificada según la necesidad del proyecto; correo transaccional cambiado a Brevo gratuito tras verificar su precio (A4 y A6); referente de la Ley 1480 ajustado a la venta sin precios por WhatsApp | (ver historial de la carpeta) |
-| 2026-12-04 | Licencia de `email-validator` verificada en su repositorio oficial (The Unlicense, dominio público): el inventario de A4 queda sin licencias por confirmar | (ver historial de la carpeta) |
+| 2026-12-04 | Licencia de `email-validator` verificada en su repositorio oficial (The Unlicense, dominio público): el inventario de A4 queda sin licencias por confirmar. RPO de A5 ajustado de 24 h a 1 h por la validación con la contraparte (acta B5 del Producto 2, P3) | (ver historial de la carpeta) |
 
 Regla: commits en al menos 2 días distintos y mínimo 3 commits por producto.
 
@@ -82,7 +82,7 @@ Regla: commits en al menos 2 días distintos y mínimo 3 commits por producto.
 
 | Herramienta | Para qué la usé | Qué parte del producto | Cómo verifiqué el resultado |
 |---|---|---|---|
-| Claude (Anthropic) en Claude Code | Proponer redacción y estructura; armar la hoja de cálculo con fórmulas; consultar páginas de precios y comprobar que los enlaces de las normas responden | A1 a A6 | Normas abiertas en sus fuentes oficiales (enlaces con fecha); precios tomados de las páginas de los proveedores el 2026-11-26; revisé las fórmulas de la hoja. La licencia de `email-validator` la verifiqué el 2026-12-04 en su repositorio oficial |
+| Claude (Anthropic) en Claude Code | Proponer redacción y estructura; armar la hoja de cálculo con fórmulas; consultar páginas de precios y comprobar que los enlaces de las normas responden | A1 a A6 | Normas abiertas en sus fuentes oficiales (enlaces con fecha); precios tomados de las páginas de los proveedores el 2026-11-26; revisé las fórmulas de la hoja. La licencia de `email-validator` la verifiqué el 2026-12-04 en su repositorio oficial. El RPO de A5 lo ajusté según el acta B5 del Producto 2 |
 
 ## 9. Declaración de autoría
 
