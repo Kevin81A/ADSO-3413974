@@ -41,7 +41,7 @@
 - [x] B2. Presupuesto de software y hardware: [B2-presupuesto.xlsx](B2-presupuesto.xlsx)
 - [x] B3. Propuesta técnica versión 1.0: [B3-propuesta-tecnica-v1.0.md](B3-propuesta-tecnica-v1.0.md) · diagrama [drawio](diagramas/arquitectura-despliegue-propuesta.drawio) · versión 1.1: [B3-propuesta-tecnica-v1.1.md](B3-propuesta-tecnica-v1.1.md) · diagrama [drawio v1.1](diagramas/arquitectura-despliegue-propuesta-v1.1.drawio)
 - [x] B4. Presentación a la contraparte: [B4-presentacion.md](B4-presentacion.md)
-- [x] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — por WhatsApp con la gerencia de SyP el 2026-12-04: 8 sugerencias (4 aceptadas, 3 negociadas, 1 rechazada) y 4 parámetros ajustados; confirmación escrita del resumen: **pendiente**
+- [x] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — por WhatsApp con la gerencia de SyP el 2026-12-04: 8 sugerencias (4 aceptadas, 3 negociadas, 1 rechazada) y 4 parámetros ajustados; resumen confirmado por escrito por la contraparte el 2026-12-04
 - [x] B6. Lista para contrato, términos de referencia y ANS: [B6-contrato-tdr-ans.md](B6-contrato-tdr-ans.md)
 - [x] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — cambios C0 (Brevo), C1 (catálogo sin precios y pedido por WhatsApp) y C2 a C8 (ajustes del acta B5)
 
