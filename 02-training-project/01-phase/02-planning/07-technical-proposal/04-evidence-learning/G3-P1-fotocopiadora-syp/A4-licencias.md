@@ -30,7 +30,7 @@ Fuente: `fastapi_backend/requirements.txt` del proyecto del equipo (versiones fi
 | pyjwt | 2.15.1 | MIT | Permisiva |
 | bcrypt | 5.0.0 | Apache-2.0 | Permisiva; conservar NOTICE y avisos de cambios |
 | python-multipart | 0.0.34 | Apache-2.0 | Permisiva; conservar NOTICE |
-| email-validator | 2.4.0 | The Unlicense (dominio público): **verificar en el repositorio del paquete** | Sin obligaciones si se confirma |
+| email-validator | 2.4.0 | The Unlicense (dominio público): verificada el 2026-12-04 en el [archivo LICENSE del repositorio oficial](https://github.com/JoshData/python-email-validator/blob/main/LICENSE) | Sin obligaciones: dominio público |
 
 **Ninguna dependencia es copyleft** (GPL/AGPL), así que no obliga a liberar el código de SyP Web.
 
