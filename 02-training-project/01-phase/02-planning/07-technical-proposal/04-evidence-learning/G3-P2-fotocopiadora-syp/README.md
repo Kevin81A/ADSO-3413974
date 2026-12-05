@@ -11,14 +11,14 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **A**, elegida según la necesidad del proyecto (1 sede en Neiva, unos 60 usuarios con cuenta, 99,0 % suficiente, tope $45 M realista para una pyme); justificación completa en el README de [G3-P1](../G3-P1-fotocopiadora-syp/README.md) |
 | Caso de estudio (nombre del proyecto de mi fork) | SyP Web · Fotocopiadoras SyP (Neiva) |
-| Fecha de la última actualización | 2026-11-26 |
+| Fecha de la última actualización | 2026-12-04 |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
 
 | Artefacto de este producto | Archivo de origen (ruta) | Cómo lo reutilicé |
 |---|---|---|
-| Diagrama de arquitectura y despliegue | `06-architecture/04-evidence-learning/G2-P1-fotocopiadora-syp/diagramas/A6-despliegue.drawio` | Lo ajusté: correo por la API de SES, pasarela en fase 2, dominio con costo y rubro del presupuesto en cada nodo |
+| Diagrama de arquitectura y despliegue | `06-architecture/04-evidence-learning/G2-P1-fotocopiadora-syp/diagramas/A6-despliegue.drawio` | Lo ajusté: correo por API externa (Amazon SES en la v1.0, Brevo en la v1.1), pasarela en fase 2, dominio con costo y rubro del presupuesto en cada nodo |
 | Riesgos | `03-execute/18-week/02-optional-activity/Plan de contingencia.png` | Base para la matriz de 6 riesgos con valor esperado |
 | Presentación | `03-execute/14-week/02-optional-activity/SIGEV_Presentacion.pptx` (estructura de pitch) | Seguí el orden problema → beneficio → solución → costo → plazo |
 | Esfuerzo y costos | Hoja A6 del Producto 1 | Horas PERT y precios trasladados al presupuesto |
@@ -37,11 +37,11 @@
 
 - [x] B1. Análisis comparativo de proveedores: [B1-comparativo-proveedores.md](B1-comparativo-proveedores.md) · [hoja](B1-comparativo-proveedores.xlsx)
 - [x] B2. Presupuesto de software y hardware: [B2-presupuesto.xlsx](B2-presupuesto.xlsx)
-- [x] B3. Propuesta técnica versión 1.0: [B3-propuesta-tecnica-v1.0.md](B3-propuesta-tecnica-v1.0.md) · diagrama [drawio](diagramas/arquitectura-despliegue-propuesta.drawio)
+- [x] B3. Propuesta técnica versión 1.0: [B3-propuesta-tecnica-v1.0.md](B3-propuesta-tecnica-v1.0.md) · diagrama [drawio](diagramas/arquitectura-despliegue-propuesta.drawio) · versión 1.1: [B3-propuesta-tecnica-v1.1.md](B3-propuesta-tecnica-v1.1.md) · diagrama [drawio v1.1](diagramas/arquitectura-despliegue-propuesta-v1.1.drawio)
 - [x] B4. Presentación a la contraparte: [B4-presentacion.md](B4-presentacion.md)
 - [ ] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — **pendiente de la reunión real con la contraparte**
 - [x] B6. Lista para contrato, términos de referencia y ANS: [B6-contrato-tdr-ans.md](B6-contrato-tdr-ans.md)
-- [ ] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) — **pendiente (depende del acta)**
+- [ ] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — v1.1 publicada con el cambio C0; **faltan los ajustes del acta B5**
 
 ## 5. Autoevaluación de mínimos
 
@@ -59,7 +59,8 @@
 |---|---|---|
 | 2026-11-26 | Comparativo, presupuesto, propuesta v1.0, presentación, contrato, términos de referencia y ANS | (ver historial de la carpeta) |
 | 2026-12-01 | Variante A justificada; precio de Brevo verificado en el navegador: el comparativo de correo recomienda ahora Brevo gratuito y el presupuesto se ajustó | (ver historial de la carpeta) |
-| (pendiente) | Reunión de validación, acta y v1.1 | |
+| 2026-12-04 | Propuesta v1.1 con el cambio C0 (Brevo) en el texto, las cifras y un diagrama de despliegue v1.1; control de cambios con el efecto en cifras y las secciones correctas | (ver historial de la carpeta) |
+| (pendiente) | Reunión de validación, acta B5 y ajustes de parámetros en la v1.1, B2 y B6 | |
 
 ## 7. Fuentes consultadas
 
@@ -76,7 +77,7 @@
 
 | Herramienta | Para qué la usé | Qué parte del producto | Cómo verifiqué el resultado |
 |---|---|---|---|
-| Claude (Anthropic) en Claude Code | Consultar las páginas de precios, armar las hojas con fórmulas, calcular la ruta crítica y proponer la redacción de la propuesta, la presentación y el ANS | B1 a B4, B6 | Precios tomados de las páginas oficiales con fecha; revisé que las cifras de la propuesta, la presentación y el presupuesto coincidan. El acta B5 **no** se generó con IA: queda para la reunión real |
+| Claude (Anthropic) en Claude Code | Consultar las páginas de precios, armar las hojas con fórmulas, calcular la ruta crítica, proponer la redacción de la propuesta, la presentación y el ANS, y aplicar el cambio C0 en la v1.1 y su diagrama | B1 a B4, B6, B3 v1.1 y B7 | Precios tomados de las páginas oficiales con fecha; revisé que las cifras de la propuesta, la presentación y el presupuesto coincidan. El acta B5 **no** se generó con IA: queda para la reunión real |
 
 ## 9. Declaración de autoría
 
@@ -84,4 +85,4 @@ Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajus
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: `Kevin81A` · Fecha: 2026-11-26
+Usuario de GitHub: `Kevin81A` · Fecha: 2026-12-04
