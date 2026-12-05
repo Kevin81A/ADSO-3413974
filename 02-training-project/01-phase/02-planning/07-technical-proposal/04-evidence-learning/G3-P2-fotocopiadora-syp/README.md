@@ -32,6 +32,8 @@
 | B3 Propuesta v1.0 | 12 secciones, diagrama ajustado, EDT de 11 tareas con ruta crítica, 6 riesgos | C3 |
 | B4 Presentación | 10 diapositivas con propósito de negociación (ideal, mínima, MAAN) y 4 objeciones | C4 |
 | B6 Contrato, términos de referencia y ANS | 14 elementos de contrato, 8 términos de referencia, ANS de 4 métricas | C7 |
+| B5 Acta de validación | Validación asíncrona por WhatsApp: las sugerencias son las palabras textuales de la contraparte; cada una con clasificación, requisito verificable, justificación, prioridad y efecto en costo y plazo | C5 |
+| B7 Propuesta v1.1 y control de cambios | 9 cambios (C0 a C8) con su efecto en costo, plazo y riesgo, propagados a B2, B6 y A5 | C6 |
 
 ## 4. Enlaces a los entregables
 
@@ -39,9 +41,9 @@
 - [x] B2. Presupuesto de software y hardware: [B2-presupuesto.xlsx](B2-presupuesto.xlsx)
 - [x] B3. Propuesta técnica versión 1.0: [B3-propuesta-tecnica-v1.0.md](B3-propuesta-tecnica-v1.0.md) · diagrama [drawio](diagramas/arquitectura-despliegue-propuesta.drawio) · versión 1.1: [B3-propuesta-tecnica-v1.1.md](B3-propuesta-tecnica-v1.1.md) · diagrama [drawio v1.1](diagramas/arquitectura-despliegue-propuesta-v1.1.drawio)
 - [x] B4. Presentación a la contraparte: [B4-presentacion.md](B4-presentacion.md)
-- [ ] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — **pendiente de la reunión real con la contraparte**
+- [x] B5. Acta de validación: [B5-acta-validacion.md](B5-acta-validacion.md) — por WhatsApp con la gerencia de SyP el 2026-12-04: 8 sugerencias (4 aceptadas, 3 negociadas, 1 rechazada) y 4 parámetros ajustados; confirmación escrita del resumen: **pendiente**
 - [x] B6. Lista para contrato, términos de referencia y ANS: [B6-contrato-tdr-ans.md](B6-contrato-tdr-ans.md)
-- [ ] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — v1.1 publicada con los cambios C0 (Brevo) y C1 (catálogo sin precios y pedido por WhatsApp); **faltan los ajustes del acta B5**
+- [x] B7. Propuesta ajustada v1.1 con control de cambios: [B7-control-cambios.md](B7-control-cambios.md) · [B3 v1.1](B3-propuesta-tecnica-v1.1.md) — cambios C0 (Brevo), C1 (catálogo sin precios y pedido por WhatsApp) y C2 a C8 (ajustes del acta B5)
 
 ## 5. Autoevaluación de mínimos
 
@@ -49,8 +51,8 @@
 |---|---|
 | Alternativas por categoría / criterios que suman 100 % | 3 y 3 / sí |
 | Riesgos en la matriz / tareas de la EDT | 6 / 11 con duración y predecesoras |
-| Sugerencias clasificadas / ajustes de parámetros | pendiente / pendiente |
-| Fecha del acta de validación | pendiente (anterior al 2026-12-05) |
+| Sugerencias clasificadas / ajustes de parámetros | 8 (4 aceptadas, 3 negociadas, 1 rechazada con argumento técnico) / 4 (P1 a P4) |
+| Fecha del acta de validación | 2026-12-04 (respuesta escrita de la contraparte por WhatsApp) |
 | Mis hojas de cálculo usan fórmulas | sí |
 
 ## 6. Historial de trabajo
@@ -60,7 +62,7 @@
 | 2026-11-26 | Comparativo, presupuesto, propuesta v1.0, presentación, contrato, términos de referencia y ANS | (ver historial de la carpeta) |
 | 2026-12-01 | Variante A justificada; precio de Brevo verificado en el navegador: el comparativo de correo recomienda ahora Brevo gratuito y el presupuesto se ajustó | (ver historial de la carpeta) |
 | 2026-12-04 | Propuesta v1.1 con el cambio C0 (Brevo) en el texto, las cifras y un diagrama de despliegue v1.1; cambio C1: la v1.1 ya no promete precios públicos ni cobro en línea, igual que A3 y la web; TR-5 de B6 con la cifra de la v1.1; control de cambios con el efecto en costo, plazo y riesgo | (ver historial de la carpeta) |
-| (pendiente) | Reunión de validación, acta B5 y ajustes de parámetros en la v1.1, B2 y B6 | |
+| 2026-12-04 | Validación por WhatsApp con la gerencia de SyP: acta B5 con 8 sugerencias clasificadas y 4 parámetros ajustados; ajustes propagados a la v1.1 (C2 a C8), al presupuesto B2, a B6 (contrato, términos de referencia y ANS) y a A5 del Producto 1 | (ver historial de la carpeta) |
 
 ## 7. Fuentes consultadas
 
@@ -72,12 +74,13 @@
 | [Amazon SES pricing](https://aws.amazon.com/ses/pricing/) | 2026-11-26 | Comparativo y presupuesto |
 | [Twilio SendGrid pricing](https://www.twilio.com/en-us/products/email-api/pricing) | 2026-11-26 | Comparativo |
 | [Brevo pricing](https://www.brevo.com/pricing/) | 2026-12-01 | Comparativo y presupuesto (plan gratuito: 300 correos/día) |
+| [Render · Persistent disks](https://render.com/docs/disks) | 2026-12-04 | Con disco persistente: una sola instancia y unos segundos sin servicio en cada despliegue (argumento de S2 y P4 en el acta B5) |
 
 ## 8. Uso de herramientas de IA (declaración)
 
 | Herramienta | Para qué la usé | Qué parte del producto | Cómo verifiqué el resultado |
 |---|---|---|---|
-| Claude (Anthropic) en Claude Code | Consultar las páginas de precios, armar las hojas con fórmulas, calcular la ruta crítica, proponer la redacción de la propuesta, la presentación y el ANS, y aplicar el cambio C0 en la v1.1 y su diagrama | B1 a B4, B6, B3 v1.1 y B7 | Precios tomados de las páginas oficiales con fecha; revisé que las cifras de la propuesta, la presentación y el presupuesto coincidan. El acta B5 **no** se generó con IA: queda para la reunión real |
+| Claude (Anthropic) en Claude Code | Consultar las páginas de precios, armar las hojas con fórmulas, calcular la ruta crítica, proponer la redacción de la propuesta, la presentación y el ANS, aplicar los cambios C0 y C1 en la v1.1, ordenar en el acta B5 la respuesta escrita de la contraparte (sus sugerencias se copiaron textuales; no se inventó ninguna), calcular el efecto de cada ajuste y propagarlo | B1 a B7 | Precios tomados de las páginas oficiales con fecha; revisé que las cifras de la propuesta, la presentación y el presupuesto coincidan. Las sugerencias del acta B5 son las palabras de la contraparte en su respuesta por WhatsApp del 2026-12-04; la clasificación y los ajustes los revisé uno por uno y recalculé las cifras nuevas en la hoja B2 |
 
 ## 9. Declaración de autoría
 
